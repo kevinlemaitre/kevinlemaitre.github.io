@@ -776,6 +776,12 @@ body:has(.project-filters input[value="r"]:checked) .project-section:not(:has(.p
     #292319;
 }
 
+.gsb-visual-accounting {
+  background:
+    radial-gradient(circle at 80% 40%, rgba(103,152,245,.2), transparent 40%),
+    #1B2638;
+}
+
 .gsb-visual-label {
   font-family: var(--font-mono);
   font-size: .7rem;
